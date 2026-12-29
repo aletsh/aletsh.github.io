@@ -7,9 +7,9 @@ layout: post
 guid: http://alejandroguerrero.es/2014/10/24/copiar-archivos-a-owncloud-directamente-en-datatu-userfiles/
 permalink: /copiar-archivos-a-owncloud-directamente-en-datatu-userfiles/
 categories:
-  - Uncategorized
+  - Servidores
 tags:
-  - Linux
+  - servidor
   - owncloud
   - rsync
   - ubuntu

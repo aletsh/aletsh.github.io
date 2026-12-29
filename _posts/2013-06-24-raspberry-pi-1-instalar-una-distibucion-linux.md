@@ -7,7 +7,11 @@ layout: post
 guid: http://alejandroguerrero.es/2013/06/24/raspberry-pi-1-instalar-una-distibucion-linux/
 permalink: /raspberry-pi-1-instalar-una-distibucion-linux/
 categories:
-  - Uncategorized
+  - Raspberry Pi
+tags:
+  - raspberry-pi
+  - linux
+  - instalacion
 ---
 Bien, ya tenemos nuestra raspi y todos los accesorios necesarios para trabajar con ésta, así que enchufamos el conector mini-usb de la corriente y…….. no arranca. ¿Por qué? Pues porque tenemos que instalar un sistema operativo!!! En el caso de que os hayais comprado un kit, muy probablemente ya venga con el S.O. Raspbian instalado por lo que os podéis saltar este paso. Para los que no tienen ningún S.O. esto es para vosotros.
 

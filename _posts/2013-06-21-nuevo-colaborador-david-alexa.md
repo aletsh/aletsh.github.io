@@ -7,7 +7,9 @@ layout: post
 guid: http://alejandroguerrero.es/2013/06/21/nuevo-colaborador-david-alexa/
 permalink: /nuevo-colaborador-david-alexa/
 categories:
-  - Uncategorized
+  - Blog
+tags:
+  - blog
 ---
 Hola a todos!!
 

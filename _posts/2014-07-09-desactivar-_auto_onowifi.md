@@ -7,10 +7,12 @@ layout: post
 guid: http://alejandroguerrero.es/2014/07/09/desactivar-_auto_onowifi/
 permalink: /desactivar-_auto_onowifi/
 categories:
-  - Uncategorized
+  - Redes
 tags:
-  - Ono
+  - redes
   - wifi
+  - ono
+  - router
 ---
 Hola!
 

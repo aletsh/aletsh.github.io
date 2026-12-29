@@ -7,7 +7,9 @@ layout: post
 guid: http://alejandroguerrero.es/2014/04/19/portfolio/
 permalink: /portfolio/
 categories:
-  - Uncategorized
+  - Blog
+tags:
+  - blog
 ---
 <div class="nimble-portfolio -isloading -skin-default" data-lightbox="prettyphoto" id="np-5ab01b07bdb57">
   <div class="-loading">

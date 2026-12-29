@@ -7,10 +7,10 @@ layout: post
 guid: http://alejandroguerrero.es/2014/04/20/plugins-para-wordpress-interesantes-vol-1/
 permalink: /plugins-para-wordpress-interesantes-vol-1/
 categories:
-  - Uncategorized
+  - WordPress
 tags:
-  - plugins
   - wordpress
+  - plugins
 ---
 Buenas a todos,
 

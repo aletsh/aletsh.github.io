@@ -7,7 +7,9 @@ layout: post
 guid: http://alejandroguerrero.es/2013/09/05/muda-de-piel/
 permalink: /muda-de-piel/
 categories:
-  - Uncategorized
+  - Blog
+tags:
+  - blog
 ---
 Hola a <tod@s>. Como podéis observar estoy realizando unos pequeños o gran cambios para un correcta y mas atractiva visualización de la Web. Es mas intuitiva (¿mas que la otra? xD) con textos y fotos mas grandes con algún que otro efectito pijo que tanto os gusta de vez en cuando. También con estas cosas tan modernas nuestro colaborador del Blog David podrá enlazarnos sus sesiones de Deep House, Soul etc en un fantástico reproductor online que sin necesidad de una previa descarga podréis realizar una escucha desde esta misma Web. Si si, sin previa descarga: A que mola!?
 

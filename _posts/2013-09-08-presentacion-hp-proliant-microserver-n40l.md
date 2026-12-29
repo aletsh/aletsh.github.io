@@ -7,7 +7,11 @@ layout: post
 guid: http://alejandroguerrero.es/2013/09/08/presentacion-hp-proliant-microserver-n40l/
 permalink: /presentacion-hp-proliant-microserver-n40l/
 categories:
-  - Uncategorized
+  - Hardware
+tags:
+  - hardware
+  - servidor
+  - hp
 ---
 Un breve texto para la gente que aún no sabe que esta página Web… si si, esta misma la que vosotros estáis leyendo está en mi casa.
 

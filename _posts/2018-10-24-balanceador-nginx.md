@@ -6,13 +6,14 @@ date: 'Wed Oct 24 2018 21:00:00 GMT+0200 (hora de verano de Europa central)'
 author: aletsh
 guid: 'http://alejandroguerrero.es/2018/10/24/balanceador-nginx/'
 permalink: /balanceador-nginx/
-categories:
-  - linux
-tags:
-  - nginx
-  - raspberry
-  - reverse proxy
 published: true
+categories:
+  - Servidores
+tags:
+  - servidor
+  - nginx
+  - raspberry-pi
+  - proxy
 ---
 En este post explicaré brevemente la forma de acceder a las webs que esten alojadas en diferentes máquinas empleando el puerto HTTP/s (80 / 443).
 

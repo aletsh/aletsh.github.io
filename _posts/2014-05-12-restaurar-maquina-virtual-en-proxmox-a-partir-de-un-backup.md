@@ -7,12 +7,11 @@ layout: post
 guid: http://alejandroguerrero.es/2014/05/12/restaurar-maquina-virtual-en-proxmox-a-partir-de-un-backup/
 permalink: /restaurar-maquina-virtual-en-proxmox-a-partir-de-un-backup/
 categories:
-  - Uncategorized
+  - Servidores
 tags:
-  - Linux
   - proxmox
-  - restore
-  - virtual machine
+  - virtualizacion
+  - backup
 ---
 Los de sistemas ya sabéis y bien, si una cosa funciona no la actualicéis
 

@@ -7,9 +7,11 @@ layout: post
 guid: http://alejandroguerrero.es/2014/05/06/politica-de-cookies/
 permalink: /politica-de-cookies/
 categories:
-  - Uncategorized
+  - Blog
 tags:
+  - blog
   - cookies
+  - legal
 ---
 Una _cookie_ es un pequeño fichero de texto que se almacena en su navegador cuando visita casi cualquier página web. Su utilidad es que la web sea capaz de recordar su visita cuando vuelva a navegar por esa página. Las _cookies_ suelen almacenar información de carácter técnico, preferencias personales, personalización de contenidos, estadísticas de uso, enlaces a redes sociales, acceso a cuentas de usuario, etc. El objetivo de la _cookie_ es adaptar el contenido de la web a su perfil y necesidades, sin _cookies_ los servicios ofrecidos por cualquier página se verían mermados notablemente. Si desea consultar más información sobre qué son las _cookies_, qué almacenan, cómo eliminarlas, desactivarlas, etc., [le rogamos se dirija a este enlace.](http://alejandroguerrero.es/mas-informacion-sobre-las-cookies/ "Más información sobre las cookies")
 

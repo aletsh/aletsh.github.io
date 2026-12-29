@@ -7,12 +7,11 @@ layout: post
 guid: http://alejandroguerrero.es/2015/03/25/comentarios-en-wordpress-si-con-disqus/
 permalink: /comentarios-en-wordpress-si-con-disqus/
 categories:
-  - Uncategorized
+  - WordPress
 tags:
+  - wordpress
   - disqus
-  - howto
-  - tutorial
-  - worpdress
+  - plugins
 ---
 Hoy he instalado un plugin que lleva tiempo rondando por la red de redes para la gestión de comentarios. Tal y como pongo en el titulo [Disqus](https://disqus.com/) es el que he elegido.
 

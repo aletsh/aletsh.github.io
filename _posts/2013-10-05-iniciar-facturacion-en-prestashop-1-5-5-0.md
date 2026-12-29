@@ -7,9 +7,10 @@ layout: post
 guid: http://alejandroguerrero.es/2013/10/05/iniciar-facturacion-en-prestashop-1-5-5-0/
 permalink: /iniciar-facturacion-en-prestashop-1-5-5-0/
 categories:
-  - Uncategorized
-tags:
   - Prestashop
+tags:
+  - prestashop
+  - facturacion
 ---
 Uno de los problemas que tuve hace un tiempo era el volver a resetear la numeración de las facturas que se generan con Prestashop ya que al realizar pruebas de pedidos, dichos pedidos eran ficticios y al Activar la tienda, la primera factura empezaba por #15.
 

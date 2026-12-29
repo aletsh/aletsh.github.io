@@ -7,12 +7,11 @@ layout: post
 guid: http://alejandroguerrero.es/2016/02/14/instalar-windows-10-mediante-usb/
 permalink: /instalar-windows-10-mediante-usb/
 categories:
-  - Uncategorized
-tags:
-  - iso
-  - usb
   - Windows
-  - Windows 10
+tags:
+  - windows
+  - usb
+  - instalacion
 ---
 Para instalar windows 10 existen dos maneras, descargar una imagen ISO para poder montarla de la forma que queramos por ejemplo en un DVD o tan simple como descargarse un asistente que nos facilitará Microsoft y en pocos paso tendremos nuestro pen drive (al poder ser de mas de 4GB) listo.
 

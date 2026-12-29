@@ -1,0 +1,111 @@
+/* Archive / filter page (tags and categories) */
+
+.archive-filters {
+  margin: 1.5rem 0 2rem;
+}
+
+.archive-filters h5 {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #8a8a8a;
+  margin: 1.2rem 0 0.5rem;
+  font-weight: 600;
+}
+
+.filter-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.filter-chip {
+  border: 1px solid #e2e2e2;
+  background: #fff;
+  color: #404040;
+  border-radius: 999px;
+  padding: 0.3rem 0.85rem;
+  font-size: 0.88rem;
+  line-height: 1.4;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.filter-chip:hover {
+  background: #f2f2f2;
+}
+
+.filter-chip.active {
+  background: #111;
+  border-color: #111;
+  color: #fff;
+}
+
+.filter-chip .chip-count {
+  opacity: 0.55;
+  font-size: 0.78em;
+  margin-left: 0.2rem;
+}
+
+.archive-status {
+  color: #777;
+  font-size: 0.9rem;
+  margin-bottom: 0.75rem;
+}
+
+.archive-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.archive-item {
+  padding: 0.95rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+.archive-item:last-child {
+  border-bottom: none;
+}
+
+.archive-item .archive-title {
+  font-size: 1.12rem;
+  font-weight: 600;
+  color: #404040;
+  display: block;
+  margin-bottom: 0.2rem;
+}
+
+.archive-item .archive-meta {
+  font-size: 0.85rem;
+  color: #8a8a8a;
+  margin-bottom: 0.25rem;
+}
+
+.archive-item .archive-cat {
+  display: inline-block;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #111;
+  background: #f0f0f0;
+  border-radius: 999px;
+  padding: 0.1rem 0.55rem;
+  margin-right: 0.4rem;
+}
+
+.archive-item .archive-tags a {
+  font-size: 0.82rem;
+  color: #777;
+  margin-right: 0.45rem;
+  text-decoration: none;
+}
+
+.archive-item .archive-tags a:hover {
+  color: #111;
+  text-decoration: underline;
+}
+
+.archive-item.is-hidden {
+  display: none;
+}

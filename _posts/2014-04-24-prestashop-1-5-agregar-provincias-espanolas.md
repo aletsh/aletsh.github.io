@@ -7,9 +7,10 @@ layout: post
 guid: http://alejandroguerrero.es/2014/04/24/prestashop-1-5-agregar-provincias-espanolas/
 permalink: /prestashop-1-5-agregar-provincias-espanolas/
 categories:
-  - Uncategorized
-tags:
   - Prestashop
+tags:
+  - prestashop
+  - localizacion
 ---
 Otro aporte más, esta vez de Prestashop.
 

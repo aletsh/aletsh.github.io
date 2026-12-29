@@ -7,12 +7,11 @@ layout: post
 guid: http://alejandroguerrero.es/2014/04/05/lentitud-en-wordpress-digamos-que-solucionado/
 permalink: /lentitud-en-wordpress-digamos-que-solucionado/
 categories:
-  - Uncategorized
+  - WordPress
 tags:
-  - plugins
   - wordpress
-  - wp-clear-up
-  - wp-optimize
+  - rendimiento
+  - plugins
 ---
 Hace unos días actualicé a la última versión de Wordpres 3.8.1 una de las páginas que administro.
 

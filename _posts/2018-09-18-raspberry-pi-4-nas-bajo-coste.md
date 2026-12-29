@@ -7,12 +7,11 @@ layout: post
 guid: http://alejandroguerrero.es/2018/09/18/raspberry-pi-4-nas-bajo-coste/
 permalink: /raspberry-pi-4-nas-bajo-coste/
 categories:
-  - Uncategorized
+  - Raspberry Pi
 tags:
+  - raspberry-pi
   - nas
-  - raspberry
-  - raspbian
-  - raspi
+  - linux
 ---
 ## Introducción {#introduccin}
 

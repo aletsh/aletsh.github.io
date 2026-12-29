@@ -7,12 +7,12 @@ layout: post
 guid: http://alejandroguerrero.es/2014/05/11/apache2-not-found-on-openmediavault/
 permalink: /apache2-not-found-on-openmediavault/
 categories:
-  - Uncategorized
+  - Servidores
 tags:
-  - Apache
-  - Linux
-  - omv
-  - OpenMediaVault
+  - servidor
+  - openmediavault
+  - apache
+  - linux
 ---
 Me he dado cuenta que tenia todos los servicios arrancados pero la Web que administra de una forma mas visual dichos servicios no me funcionaba.  
 He accedido por _terminal_ para intentar arreglarlo y esto es lo que he realizado:

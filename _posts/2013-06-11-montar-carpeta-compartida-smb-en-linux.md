@@ -7,7 +7,11 @@ layout: post
 guid: http://alejandroguerrero.es/2013/06/11/montar-carpeta-compartida-smb-en-linux/
 permalink: /montar-carpeta-compartida-smb-en-linux/
 categories:
-  - Uncategorized
+  - Linux
+tags:
+  - linux
+  - smb
+  - carpetas-compartidas
 ---
 SMB, o SAMBA protocolo para compartir archivos con equipos que tengan el S.O de Microsoft a través de nuestras distribuciones Linux.
 

@@ -7,12 +7,12 @@ layout: post
 guid: http://alejandroguerrero.es/2015/09/14/instalar-y-mantener-un-wordpress-de-forma-diferente-y-sencilla/
 permalink: /instalar-y-mantener-un-wordpress-de-forma-diferente-y-sencilla/
 categories:
-  - Uncategorized
+  - WordPress
 tags:
-  - grunt
-  - node.js
   - wordpress
-  - yeoman
+  - grunt
+  - nodejs
+  - desarrollo
 ---
 Hace unos días llevo recopilando información para hacer una mini guía de instalación y mantenimiento de una página WordPress de una forma distinta o mejor dicho, de una forma “mas moderna”.
 

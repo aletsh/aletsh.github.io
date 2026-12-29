@@ -7,7 +7,11 @@ layout: post
 guid: http://alejandroguerrero.es/2014/03/24/adsb-radar-radar-casero-en-construccion/
 permalink: /adsb-radar-radar-casero-en-construccion/
 categories:
-  - Uncategorized
+  - Hardware
+tags:
+  - hardware
+  - radio
+  - raspberry-pi
 ---
 Unas breves lineas para dar a conocer como hacer un Radar de bajo coste y poder ver las aeronaves y mas cosas que ahora no vienen al caso y no se si puedo publicar en vuestro ordenador.
 

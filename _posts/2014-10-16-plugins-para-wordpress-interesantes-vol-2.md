@@ -7,13 +7,10 @@ layout: post
 guid: http://alejandroguerrero.es/2014/10/16/plugins-para-wordpress-interesantes-vol-2/
 permalink: /plugins-para-wordpress-interesantes-vol-2/
 categories:
-  - Uncategorized
+  - WordPress
 tags:
-  - login
-  - management
-  - private
-  - users
   - wordpress
+  - plugins
 ---
 A continuación destaco los plugins con los que estoy trabajando y/o usando actualmente:
 

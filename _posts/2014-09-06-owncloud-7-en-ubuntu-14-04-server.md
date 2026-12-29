@@ -7,10 +7,10 @@ layout: post
 guid: http://alejandroguerrero.es/2014/09/06/owncloud-7-en-ubuntu-14-04-server/
 permalink: /owncloud-7-en-ubuntu-14-04-server/
 categories:
-  - Uncategorized
+  - Servidores
 tags:
-  - owcloud
-  - tutorial
+  - servidor
+  - owncloud
   - ubuntu
 ---
 En este post voy a explicaros como instalar en vuestra maquina un Owncloud. Es bastante sencillo si necesitais ayuda os puedo dar soporte solamente teneis que ir a la página de contacto y escribir en ese formulario.</p> 

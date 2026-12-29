@@ -7,7 +7,11 @@ layout: post
 guid: http://alejandroguerrero.es/2014/05/06/mas-informacion-sobre-las-cookies/
 permalink: /mas-informacion-sobre-las-cookies/
 categories:
-  - Uncategorized
+  - Blog
+tags:
+  - blog
+  - cookies
+  - legal
 ---
 ## ¿Qué es una cookie? {#quesunacookie}
 

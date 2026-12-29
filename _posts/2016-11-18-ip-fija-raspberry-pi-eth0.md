@@ -7,15 +7,11 @@ layout: post
 guid: http://alejandroguerrero.es/2016/11/18/ip-fija-raspberry-pi-eth0/
 permalink: /ip-fija-raspberry-pi-eth0/
 categories:
-  - Uncategorized
+  - Raspberry Pi
 tags:
-  - eth0
-  - fija
-  - ip
-  - raspberry
-  - raspberry pi
-  - raspbian
-  - static
+  - raspberry-pi
+  - redes
+  - linux
 ---
 Hay que **editar** el siguiente \*\*archivo \*\*
 

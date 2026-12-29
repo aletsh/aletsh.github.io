@@ -7,11 +7,11 @@ layout: post
 guid: http://alejandroguerrero.es/2016/09/26/configurar-wifi-raspberry-pi/
 permalink: /configurar-wifi-raspberry-pi/
 categories:
-  - Uncategorized
+  - Raspberry Pi
 tags:
-  - raspberry
+  - raspberry-pi
   - wifi
-  - wireless
+  - redes
 ---
 Voy a poner el código necesario para que funcione correctamente una Raspberry Pi a la Wifi deseada. Son dos cómodos pasos.
 

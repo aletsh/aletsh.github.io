@@ -7,9 +7,11 @@ layout: post
 guid: http://alejandroguerrero.es/2014/09/18/pc-de-bajo-coste-para-tu-tv/
 permalink: /pc-de-bajo-coste-para-tu-tv/
 categories:
-  - Uncategorized
+  - Hardware
 tags:
-  - raspbmc
+  - hardware
+  - raspberry-pi
+  - multimedia
 ---
 Pues si, el pc de bajo coste tal y como estas pensando es una Raspberry Pi. En mi caso es el modelo B+ que trae 4 puertos USB y no trae puerto VGA como su antecesora.
 

@@ -7,11 +7,11 @@ layout: post
 guid: http://alejandroguerrero.es/2014/05/30/engeldroid-yomvi/
 permalink: /engeldroid-yomvi/
 categories:
-  - Uncategorized
+  - Hardware
 tags:
   - android
-  - engel
-  - yomvi
+  - hardware
+  - television
 ---
 He estado probando unos modelos de Android TV de la marca Engel que a continuación escribiré breve mente mi punto de vista con algunas APP (Yonvi, Samba cliente) que he probado. He probado estos dos:
 

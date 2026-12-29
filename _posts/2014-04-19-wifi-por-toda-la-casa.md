@@ -7,13 +7,12 @@ layout: post
 guid: http://alejandroguerrero.es/2014/04/19/wifi-por-toda-la-casa/
 permalink: /wifi-por-toda-la-casa/
 categories:
-  - Uncategorized
+  - Redes
 tags:
-  - client-bridge
-  - dd-wrt
+  - redes
   - wifi
-  - wifi-bridge
-  - wrt160nl
+  - dd-wrt
+  - repetidor
 ---
 Veo últimamente que tenéis problemas con vuestra cobertura Wifi o que básicamente queréis tener wifi en el “jardín”. _Digo Jardín como podría decir otra cosa._
 

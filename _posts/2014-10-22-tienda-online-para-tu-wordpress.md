@@ -7,13 +7,11 @@ layout: post
 guid: http://alejandroguerrero.es/2014/10/22/tienda-online-para-tu-wordpress/
 permalink: /tienda-online-para-tu-wordpress/
 categories:
-  - Uncategorized
+  - WordPress
 tags:
-  - Comercio Electronico
-  - plugins
-  - Tienda Online
-  - WooCommerce
   - wordpress
+  - woocommerce
+  - plugins
 ---
 Buenas, como todos ya sabeís existe un plugin bastante potente y conocido denominado Woocommerce. El cual nos monta una tienda en el backend de nuestro WordPress.
 

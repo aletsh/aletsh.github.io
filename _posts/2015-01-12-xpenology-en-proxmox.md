@@ -7,10 +7,11 @@ layout: post
 guid: http://alejandroguerrero.es/2015/01/12/xpenology-en-proxmox/
 permalink: /xpenology-en-proxmox/
 categories:
-  - Uncategorized
+  - Servidores
 tags:
   - proxmox
-  - xpenlogy
+  - virtualizacion
+  - nas
 ---
 Buenas a todos,  
 actualmente estuve gugleando como instalar una maquina virtual con el SSOO que esta muy de moda: [XPenology](http://www.xpenology.nl/ "XPenology").

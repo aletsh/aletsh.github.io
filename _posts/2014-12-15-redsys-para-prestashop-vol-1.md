@@ -7,12 +7,11 @@ layout: post
 guid: http://alejandroguerrero.es/2014/12/15/redsys-para-prestashop-vol-1/
 permalink: /redsys-para-prestashop-vol-1/
 categories:
-  - Uncategorized
-tags:
-  - invoice
-  - modules
   - Prestashop
+tags:
+  - prestashop
   - redsys
+  - pagos
 ---
 No os contare como instalar plugins para Prestashop, ya sois lo suficientemente mayores para hacerlo y hay mil videos que seguro que te ayudara a la gran pregunta de como instalarlos.
 

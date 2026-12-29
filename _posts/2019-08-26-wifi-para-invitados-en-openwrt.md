@@ -3,11 +3,11 @@ layout: post
 published: true
 title: Wifi para invitados en OpenWrt
 subtitle: Configuracion para habilitar una red Wifi para invitados en 3 comodos pasos.
-category:
-  - redes
+categories:
+  - Redes
 tags:
+  - redes
   - wifi
-  - invitados
   - openwrt
 ---
 ## Ingredientes

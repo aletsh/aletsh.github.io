@@ -7,9 +7,9 @@ layout: post
 guid: http://alejandroguerrero.es/2013/06/10/primer-post/
 permalink: /primer-post/
 categories:
-  - Uncategorized
+  - Blog
 tags:
-  - Bienvenida
+  - blog
 ---
 Hace mil años que quería publicar un blog sobre “fricadas” y ahora lo hago xD.
 

@@ -7,7 +7,11 @@ layout: post
 guid: http://alejandroguerrero.es/2013/07/01/test-velocidad-disco-duro-en-linux/
 permalink: /test-velocidad-disco-duro-en-linux/
 categories:
-  - Uncategorized
+  - Linux
+tags:
+  - linux
+  - disco
+  - rendimiento
 ---
 Esta entrada viene relacionada por varios motivos:
 

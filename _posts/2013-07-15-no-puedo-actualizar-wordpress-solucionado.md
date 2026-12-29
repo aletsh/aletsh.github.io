@@ -7,9 +7,10 @@ layout: post
 guid: http://alejandroguerrero.es/2013/07/15/no-puedo-actualizar-wordpress-solucionado/
 permalink: /no-puedo-actualizar-wordpress-solucionado/
 categories:
-  - Uncategorized
+  - WordPress
 tags:
   - wordpress
+  - errores
 ---
 Me acaba de ocurrir un error que seguro que a muchos de vosotros os ha podido pasar y lo quiero compartir para futuros <span style="text-decoration: line-through;">no-dolores</span> de cabeza.
 

@@ -7,9 +7,12 @@ layout: post
 guid: http://alejandroguerrero.es/2014/05/24/wp-super-cache-vs-wp-total-cache/
 permalink: /wp-super-cache-vs-wp-total-cache/
 categories:
-  - Uncategorized
+  - WordPress
 tags:
   - wordpress
+  - rendimiento
+  - plugins
+  - cache
 ---
 Estos son algunos de los Plugins para WordPress que he ido empleando últimamente.
 

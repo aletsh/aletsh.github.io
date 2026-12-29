@@ -7,7 +7,11 @@ layout: post
 guid: http://alejandroguerrero.es/2013/07/04/comando-ftp-en-linux/
 permalink: /comando-ftp-en-linux/
 categories:
-  - Uncategorized
+  - Linux
+tags:
+  - linux
+  - ftp
+  - terminal
 ---
 Hay veces que necesitamos conectarnos desde la terminal a un servidor FTP. Os pongo un caso practico que estuve haciendo hace unos instantes.
 

@@ -7,7 +7,11 @@ layout: post
 guid: http://alejandroguerrero.es/2013/09/16/ls-cannot-access-nas-permission-deneid-solucionado/
 permalink: /ls-cannot-access-nas-permission-deneid-solucionado/
 categories:
-  - Uncategorized
+  - Linux
+tags:
+  - linux
+  - nas
+  - permisos
 ---
 Hacia ya unos meses que tenia el [servidor en marcha](http://alejandroguerrero.es/presentacion-hp-proliant-microserver-n40l/ "Presentación HP Proliant Microserver N40L") y nunca me había pasado algo igual.
 

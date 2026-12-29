@@ -7,10 +7,11 @@ layout: post
 guid: http://alejandroguerrero.es/2017/11/28/pyrocms-sqlstatehy000-2002-no-such-file-or-directory/
 permalink: /pyrocms-sqlstatehy000-2002-no-such-file-or-directory/
 categories:
-  - Uncategorized
+  - Servidores
 tags:
   - pyrocms
-  - 'SQLSTATE[HY000]'
+  - errores
+  - php
 ---
 Si estas empleando MAMP/MAMP PRO y tienes un error de este tipo al crear un addon / plantilla etc, osea con este comando:
 

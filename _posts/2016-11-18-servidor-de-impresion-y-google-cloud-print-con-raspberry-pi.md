@@ -7,19 +7,12 @@ layout: post
 guid: http://alejandroguerrero.es/2016/11/18/servidor-de-impresion-y-google-cloud-print-con-raspberry-pi/
 permalink: /servidor-de-impresion-y-google-cloud-print-con-raspberry-pi/
 categories:
-  - Uncategorized
+  - Raspberry Pi
 tags:
-  - cloud print
-  - cloudprint
+  - raspberry-pi
   - cups
-  - google print
-  - prints
-  - rapsberry
-  - raspberry pi
-  - raspi
-  - raspy
-  - server
-  - Servidor de impresion
+  - impresion
+  - google
 ---
 > Tenía la necesidad de poder imprimir (en mi **HP LaserJet 1020**) sin tener que estar encendiendo el ordenador cada vez. Aun así era bastante cómodo el hecho de imprimir desde cualquier lado y sin tocar nada, se imprimía el documento que había mandado por Google Print y lo único que tenía que hacer era pulsar el boton _power_ del ordenador que tenía la impresora.
 > 

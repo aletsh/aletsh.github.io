@@ -7,7 +7,11 @@ layout: post
 guid: http://alejandroguerrero.es/2013/06/10/crear-modificar-particion-en-linux/
 permalink: /crear-modificar-particion-en-linux/
 categories:
-  - Uncategorized
+  - Linux
+tags:
+  - linux
+  - particiones
+  - disco
 ---
 He ido a comprar un disco duro el cual quiero ponerlo en mi servidor que tiene el S.O Linux (Debian) (en otros post reflejare como lo monté).
 

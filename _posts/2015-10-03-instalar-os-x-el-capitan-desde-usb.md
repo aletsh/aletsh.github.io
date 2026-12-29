@@ -7,12 +7,11 @@ layout: post
 guid: http://alejandroguerrero.es/2015/10/03/instalar-os-x-el-capitan-desde-usb/
 permalink: /instalar-os-x-el-capitan-desde-usb/
 categories:
-  - Uncategorized
+  - macOS
 tags:
-  - apple
-  - el capitan
-  - os x
-  - os x el capitan
+  - macos
+  - usb
+  - instalacion
 ---
 Si, has leído bien. Esta entrada servirá para que instales OS X El Capitan en tu equipo desde 0, limpiamente, desde un USB.
 

@@ -7,18 +7,12 @@ layout: post
 guid: http://alejandroguerrero.es/2016/07/29/openwrt-limitar-ancho-de-banda-wifi/
 permalink: /openwrt-limitar-ancho-de-banda-wifi/
 categories:
-  - Uncategorized
+  - Redes
 tags:
-  - ancho de banda
-  - bandwith
-  - internet
-  - limit
-  - limitar
+  - redes
+  - wifi
   - openwrt
   - qos
-  - sqm
-  - wifi
-  - wireless
 ---
 ## Pre-requisitos {#prerequisitos}
 

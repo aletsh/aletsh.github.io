@@ -7,11 +7,11 @@ layout: post
 guid: http://alejandroguerrero.es/2014/12/07/error-404-al-pagar-con-paypal-en-prestashop-solucionado/
 permalink: /error-404-al-pagar-con-paypal-en-prestashop-solucionado/
 categories:
-  - Uncategorized
+  - Prestashop
 tags:
-  - "404"
-  - error
+  - prestashop
   - paypal
+  - errores
 ---
 En muchas ocasiones estuve “Googleando” sobre el mismo tema cada vez que construyo una pagina en Prestashop.
 

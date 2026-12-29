@@ -7,10 +7,10 @@ layout: post
 guid: http://alejandroguerrero.es/2014/10/01/test-de-velocidad-de-transferencia-usando-terminal/
 permalink: /test-de-velocidad-de-transferencia-usando-terminal/
 categories:
-  - Uncategorized
-tags:
   - Linux
-  - speedtest
+tags:
+  - linux
+  - rendimiento
   - terminal
 ---
 Pues bien, actualmente existe ya una aplicación llamada speedtest-cli, el cuál, es un sencillo cliente CLI y escrito en Phyton el cuál mide el ancho de banda de manera bi-direccional usando la infraestructura de SpeedTest, vale reseñar que este cliente funciona tanto en las versiones 2.4 como en la 3.4 de Phyton.

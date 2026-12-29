@@ -6,17 +6,14 @@ date: 'Wed Jan 06 2016 21:33:39 GMT+0100 (hora estándar de Europa central)'
 author: aletsh
 guid: 'http://alejandroguerrero.es/2016/01/06/ddclient-cloudflare/'
 permalink: /ddclient-cloudflare/
+published: true
 categories:
-  - Uncategorized
+  - Redes
 tags:
+  - redes
+  - dns
   - cloudflare
   - ddclient
-  - dinamic
-  - dns
-  - dyndns
-  - namecheap
-  - no-ip
-published: true
 ---
 ## Introducción tostonazo
 

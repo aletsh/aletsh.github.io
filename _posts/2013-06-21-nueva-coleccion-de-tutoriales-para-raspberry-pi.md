@@ -7,7 +7,10 @@ layout: post
 guid: http://alejandroguerrero.es/2013/06/21/nueva-coleccion-de-tutoriales-para-raspberry-pi/
 permalink: /nueva-coleccion-de-tutoriales-para-raspberry-pi/
 categories:
-  - Uncategorized
+  - Raspberry Pi
+tags:
+  - raspberry-pi
+  - tutoriales
 ---
 Hace unos meses decidí comprarme una Raspberry Pi (de ahora en adelante raspi, para acortar) con la única intención de poder grabar los podcast de los programas que hago en la radio, ya que necesitaba traer el portatil a los estudios para eso, y al ser más grande y de más valor que la raspi se me hacía incómodo transportarlo. Dicho experimento no salió como esperaba (por lo que me sigo trayendo el mac al programa, ya detallaré más adelante el por qué), pero vi que se podían hacer un montón de cosas (porque de hecho la raspi es un pc funcionando sobre linux totalmente funcional), las cuales recogeré en este blog las que más me han parecido interesantes y que han formado parte de mi día a día.
 

@@ -7,13 +7,10 @@ layout: post
 guid: http://alejandroguerrero.es/2015/08/22/borrar-windows-old-borrar-windows-anterior/
 permalink: /borrar-windows-old-borrar-windows-anterior/
 categories:
-  - Uncategorized
-tags:
-  - Upgrade
   - Windows
-  - Windows 10
-  - Windows 7
-  - Windows 8
+tags:
+  - windows
+  - mantenimiento
 ---
 Muchos de vosotros habéis actualizado Windows, sea desde Windows 7 al Windows 8, Windows 8.1 o al último Windows 10 pero sin realizar una instalación limpia desde cero y tal vez os hayáis dado cuenta que vuestro disco duro tiene menos espacio que antes de la instalación. Esto significa que aún existen los archivos del Windows anterior.
 

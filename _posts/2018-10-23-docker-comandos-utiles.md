@@ -6,11 +6,13 @@ date: 'Tue Oct 23 2018 15:56:05 GMT+0200 (hora de verano de Europa central)'
 author: aletsh
 guid: 'http://alejandroguerrero.es/2018/10/23/docker-comandos-utiles/'
 permalink: /docker-comandos-utiles/
+published: true
 categories:
-  - Uncategorized
+  - Servidores
 tags:
   - docker
-published: true
+  - servidor
+  - contenedores
 ---
 Acceso a una consola de Docker desde la terminal:
 

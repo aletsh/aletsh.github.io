@@ -7,7 +7,11 @@ layout: post
 guid: http://alejandroguerrero.es/2013/07/18/raspbery-pi-2-acceso-remoto-via-ssh/
 permalink: /raspbery-pi-2-acceso-remoto-via-ssh/
 categories:
-  - Uncategorized
+  - Raspberry Pi
+tags:
+  - raspberry-pi
+  - ssh
+  - acceso-remoto
 ---
 Si habéis seguido el anterior tutorial ya deberíais de tener una distro instalada en vuestra sd. En este tutorial me basaré en Raspbian, que es la distro más usada, para configurar el acceso remoto a la raspi. Esto nos permitirá entre otras cosas:
 

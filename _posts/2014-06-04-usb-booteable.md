@@ -7,10 +7,11 @@ layout: post
 guid: http://alejandroguerrero.es/2014/06/04/usb-booteable/
 permalink: /usb-booteable/
 categories:
-  - Uncategorized
+  - Windows
 tags:
-  - booteable
+  - windows
   - usb
+  - instalacion
 ---
 En este tutorial os voy a explicar en muy cómodos pasos como hacer un USB (Pen Drive) Booteable, hablando en cristiano: “arrancable” desde la POST BIOS, mas en cristiano aún: Para poder instalar cualquier Sistema Operativo/utilidad desde un USB como por ejemplo:
 

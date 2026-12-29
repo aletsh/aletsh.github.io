@@ -7,7 +7,11 @@ layout: post
 guid: http://alejandroguerrero.es/2014/05/23/cambiar-bateria-alienware-m14x-r/
 permalink: /cambiar-bateria-alienware-m14x-r/
 categories:
-  - Uncategorized
+  - Hardware
+tags:
+  - hardware
+  - portatil
+  - alienware
 ---
 Vídeo tutorial que muestra como cambiar la batería de un AlienWare M14X R.
 
