@@ -7,6 +7,9 @@
 # --- Required options --- #
 ############################
 
+url: "https://alejandroguerrero.es"
+baseurl: ""
+
 # Name of website
 title: Alejandro Guerrero
 
